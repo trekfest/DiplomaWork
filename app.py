@@ -94,6 +94,7 @@ def nice_marks(vmin, vmax, n=7):
 
 # ---------- Dash UI ----------
 app = dash.Dash(__name__)
+server = app.server
 pid0 = PATIENTS[0]
 b0 = patient_bounds(data, pid0)
 
