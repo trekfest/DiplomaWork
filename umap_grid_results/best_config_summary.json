@@ -1,0 +1,81 @@
+{
+  "best": {
+    "best_silhouette": 0.40332189202308655,
+    "umap": {
+      "n_neighbors": 15,
+      "min_dist": 0.1,
+      "metric": "euclidean"
+    },
+    "clusterer": {
+      "k": 3,
+      "name": "kmeans"
+    }
+  },
+  "top5": [
+    {
+      "silhouette": 0.40332189202308655,
+      "n_effective_clusters": 3,
+      "umap": {
+        "n_neighbors": 15,
+        "min_dist": 0.1,
+        "metric": "euclidean"
+      },
+      "clusterer": {
+        "k": 3,
+        "name": "kmeans"
+      }
+    },
+    {
+      "silhouette": 0.40332189202308655,
+      "n_effective_clusters": 3,
+      "umap": {
+        "n_neighbors": 15,
+        "min_dist": 0.1,
+        "metric": "euclidean"
+      },
+      "clusterer": {
+        "k": 3,
+        "name": "agglomerative"
+      }
+    },
+    {
+      "silhouette": 0.36549606919288635,
+      "n_effective_clusters": 3,
+      "umap": {
+        "n_neighbors": 5,
+        "min_dist": 0.6,
+        "metric": "correlation"
+      },
+      "clusterer": {
+        "k": 3,
+        "name": "kmeans"
+      }
+    },
+    {
+      "silhouette": 0.36549606919288635,
+      "n_effective_clusters": 3,
+      "umap": {
+        "n_neighbors": 5,
+        "min_dist": 0.6,
+        "metric": "correlation"
+      },
+      "clusterer": {
+        "k": 3,
+        "name": "agglomerative"
+      }
+    },
+    {
+      "silhouette": 0.35200849175453186,
+      "n_effective_clusters": 4,
+      "umap": {
+        "n_neighbors": 15,
+        "min_dist": 0.1,
+        "metric": "euclidean"
+      },
+      "clusterer": {
+        "k": 4,
+        "name": "kmeans"
+      }
+    }
+  ]
+}

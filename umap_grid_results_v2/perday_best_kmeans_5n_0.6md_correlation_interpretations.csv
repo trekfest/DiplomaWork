@@ -1,0 +1,4 @@
+cluster,n_patients,top_features_high,top_features_low,label_suggestion
+0,3,"tir_3_9_10, meals_per_day, n_meals","bg_mean, pct_hyper_gt10, cluster",Near-average profile
+1,3,"pct_hypo_lt3_9, bg_std, best_lag_min","n_meals, meals_per_day, cluster",Hypoglycemia-prone
+2,3,"bg_mean, pct_hyper_gt10, corr_bg_carbs","tir_3_9_10, pct_hypo_lt3_9, cluster",Near-average profile
